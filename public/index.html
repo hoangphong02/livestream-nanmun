@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ASMR Spa Nặn Mụn — Troll Nhân Viên Spa (TikTok Live)</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="stage-wrapper" id="stage">
+    <canvas id="spa-canvas"></canvas>
+    <div class="screen-flash" id="screen-flash"></div>
+    <div class="popups-layer" id="popups-layer"></div>
+
+    <!-- ULTRA-COMPACT TOP HUD (Single-line crisp message, never wraps or blocks forehead!) -->
+    <header class="top-hud">
+      <div class="top-row">
+        <div class="client-pill">
+          <span id="hud-client-icon">🌶️</span>
+          <span id="hud-client-name">Ca #1 • Khách Mì Cay</span>
+        </div>
+        <div class="stat-pill">
+          ✨ Xong: <strong id="hud-glow-count">0</strong> ca
+        </div>
+      </div>
+
+      <div class="title-card">
+        <div class="clean-meta">
+          <span class="game-title">😈 <span class="grad-text">ĐỪNG ĐỂ SPA TAN CA!</span></span>
+          <span class="pimple-count">CÒN <strong id="hud-pimples-left">22</strong> MỤN <span class="pct-hi">(<span id="hud-clean-pct">0%</span>)</span></span>
+        </div>
+        <div class="clean-bar">
+          <div class="clean-fill" id="hud-clean-fill"></div>
+        </div>
+        <div class="status-line" id="hud-status-line">😊 Sắp tan ca rồi — Tặng quà đút đồ cay troll ngay!</div>
+      </div>
+
+      <!-- Compact Left Action Feed -->
+      <div class="action-feed" id="action-feed"></div>
+    </header>
+
+    <!-- Big Gift Troll Alert Banner -->
+    <div class="gift-alert" id="gift-alert">
+      <div class="gift-alert-icon" id="gift-alert-icon">🌶️</div>
+      <div class="gift-alert-body">
+        <div class="gift-alert-title" id="gift-alert-title">THÁNH TROLL RA TAY!</div>
+        <div class="gift-alert-sub" id="gift-alert-sub">Đút Tô Mì Cay → Mọc thêm +5 mụn!</div>
+      </div>
+    </div>
+
+    <!-- 100% Glow-Up Celebration Banner -->
+    <div class="glow-banner" id="glow-banner">
+      <div class="glow-title">✨ XONG CA! SẠCH BÓNG 100%! ✨</div>
+      <div class="glow-sub" id="glow-hero">Đang mời vị khách tiếp theo lên giường Spa...</div>
+    </div>
+
+    <!-- SLEEK VERTICAL MINI GIFT LEGEND ON RIGHT EDGE (Small, never blocks face or TikTok chat!) -->
+    <section class="gift-legend-dock" id="gift-legend-dock">
+      <div class="legend-header">😈 TROLL SPA</div>
+      <div class="legend-grid" id="gift-legend-grid"></div>
+    </section>
+
+    <!-- Bottom Slim Activity Ticker -->
+    <footer class="bottom-hud">
+      <div class="recent-pill" id="recent-pill">🌹 Hoa Hồng = 🌶️ Mì Cay (+5) • 💬 CMT / Tym = Phụ Spa nặn!</div>
+    </footer>
+  </div>
+
+  <script type="module" src="game.js"></script>
+</body>
+</html>

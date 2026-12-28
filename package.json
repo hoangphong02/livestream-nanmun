@@ -1,0 +1,17 @@
+{
+  "name": "game-3d-asmr-spa-nan-mun-tiktok",
+  "version": "3.0.0",
+  "description": "Game 3D Livestream TikTok - ASMR Spa Nan Mun Can Canh vs Troll Mi Cay Tra Sua",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "msedge-tts": "^2.1.1",
+    "three": "^0.170.0",
+    "tiktok-live-connector": "^2.1.0",
+    "ws": "^8.18.0"
+  }
+}
